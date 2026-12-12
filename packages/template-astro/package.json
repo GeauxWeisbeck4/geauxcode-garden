@@ -15,7 +15,7 @@
     "@marp-team/marp-core": "^4.3.0",
     "@types/highlight.js": "^9.12.4",
     "@types/markdown-it": "^14.1.2",
-    "astro": "^7.2.6",
+    "astro": "^7.4.7",
     "astro-icon": "^1.1.5",
     "dompurify": "^3.4.9",
     "esbuild": "^0.28.0",
